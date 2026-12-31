@@ -4,11 +4,13 @@
 <p>Gestión socioambiental transparente para proyectos de ingeniería,<br>diseñada para Avalanche.</p>
 <p>
 <img src="https://img.shields.io/badge/Avalanche-L1-E84142?style=for-the-badge&logo=avalanche&logoColor=white" alt="Avalanche L1">
-<img src="https://img.shields.io/badge/Estado-Idea-3B82F6?style=for-the-badge" alt="Estado: prototipo">
+<img src="https://img.shields.io/badge/Estado-Prototipo-3B82F6?style=for-the-badge" alt="Estado: prototipo">
 <img src="https://img.shields.io/badge/Hecho%20en-Chile-0033A0?style=for-the-badge" alt="Hecho en Chile">
+<img src="https://img.shields.io/badge/Ideathon-1%C2%B0%20lugar-F59E0B?style=for-the-badge" alt="Primer lugar en la Ideathon">
 
 </p>
 <p>
+<a href="#primer-lugar">Primer lugar</a> ·
 <a href="#por-que-thaw">¿Por qué Thaw?</a> ·
 <a href="#que-hace">Qué hace</a> ·
 <a href="#como-funciona">Cómo funciona</a> ·
@@ -18,6 +20,12 @@
 </div>
 <img src="src/img/main panel.png" alt="Main Panel">
 <hr>
+
+<h2 id="primer-lugar">🏆 Primer lugar en la Ideathon</h2>
+
+<p>Thaw ganó el primer lugar en la Ideathon de Avalanche y la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile, previa a la hackathon de octubre de 2026. Es un proyecto individual de Tomás Bastias.</p>
+
+<p>🎬 <a href="https://youtu.be/2RaIgBVjFT8">Mira la demo y el pitch en YouTube</a></p>
 
 <h2 id="por-que-thaw">❄️ ¿Por qué Thaw?</h2>
 
